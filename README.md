@@ -20,7 +20,7 @@ Open to **data analyst and business intelligence roles**: internships and entry-
 
 ## Tools
 
-**Languages:** SQL, Python
-**Data:** pandas, dbt, BigQuery, DuckDB
-**Analysis:** A/B testing, cohort and survival analysis, forecasting
-**Visualization:** Tableau, matplotlib
+- **Languages:** SQL, Python
+- **Data:** pandas, dbt, BigQuery, DuckDB
+- **Analysis:** A/B testing, cohort and survival analysis, forecasting
+- **Visualization:** Tableau, matplotlib
